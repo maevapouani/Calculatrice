@@ -10,3 +10,9 @@ multiplication = nombre1 * nombre2
 print("Résultat de l'addition :", addition)
 print("Résultat de la soustraction :", soustraction)
 print("Résultat de la multiplication :", multiplication)
+
+if nombre2 != 0:
+    division = nombre1 / nombre2
+    print("Résultat de la division :", division)
+else:
+    print("Impossible de diviser par zéro !")
